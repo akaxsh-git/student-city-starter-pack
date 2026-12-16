@@ -1,0 +1,24 @@
+{
+  "cities": {
+    "Pune": {
+      "pg": [
+        { "name": "Sharma PG", "area": "Kothrud", "page": "http://localhost:8081/", "network": "http://localhost:8081/sharma_pg" },
+        { "name": "Green Nest PG", "area": "Viman Nagar", "page": "http://localhost:8082/", "network": "http://localhost:8082/green_nest_pg" }
+      ],
+      "tiffin": [
+        { "name": "Annapurna Tiffin", "area": "Kothrud", "page": "http://localhost:8083/", "network": "http://localhost:8083/annapurna_tiffin" }
+      ],
+      "scooter": [
+        { "name": "Zoom Scooters", "area": "Deccan", "page": "http://localhost:8084/", "network": "http://localhost:8084/zoom_scooters" }
+      ]
+    },
+    "Bengaluru": {
+      "joinLink": "mailto:hello@example.com",
+      "pg": [
+        { "name": "Sai Residency", "area": "Koramangala", "page": "http://localhost:8085/", "network": "http://localhost:8085/sai_residency" }
+      ],
+      "tiffin": [],
+      "scooter": []
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "green_nest_pg"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}

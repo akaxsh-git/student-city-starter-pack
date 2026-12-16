@@ -1,0 +1,71 @@
+{
+  "id": "sharma_pg",
+  "name": "Sharma PG",
+  "color": "#9a3412",
+  "tagline": "A homely PG in Kothrud, a short ride from your college.",
+  "about": "The Sharma family lives on the ground floor and has rented rooms to students since 2009. The lanes are quiet, the Wi-Fi reaches every room, and someone is always home if you need help.",
+  "openTo": "Boys and girls, on separate floors",
+  "address": "Lane 5, near Karve Putala",
+  "area": "Kothrud",
+  "city": "Pune",
+  "contact": {
+    "phone": "+91 00000 00001",
+    "email": "sharmapg@example.com",
+    "hours": "9 AM to 9 PM, every day"
+  },
+  "nearbyColleges": [
+    { "name": "MIT World Peace University", "distanceKm": 2, "howToReach": "About 10 minutes by scooter or bus" },
+    { "name": "Cummins College of Engineering", "distanceKm": 2.5, "howToReach": "About 10 minutes by scooter" },
+    { "name": "Fergusson College", "distanceKm": 5, "howToReach": "About 20 minutes by bus" }
+  ],
+  "rooms": [
+    {
+      "id": "single",
+      "name": "Single Room",
+      "sharing": 1,
+      "rentPerMonth": 11500,
+      "bedsFree": 1,
+      "features": ["Attached bathroom", "Study table and chair", "Balcony"]
+    },
+    {
+      "id": "double",
+      "name": "Double Sharing Room",
+      "sharing": 2,
+      "rentPerMonth": 8000,
+      "bedsFree": 3,
+      "features": ["Attached bathroom", "A study table and cupboard each"]
+    },
+    {
+      "id": "triple",
+      "name": "Triple Sharing Room",
+      "sharing": 3,
+      "rentPerMonth": 6000,
+      "bedsFree": 0,
+      "features": ["Shared bathroom on the floor", "A cupboard each"]
+    }
+  ],
+  "includedInRent": ["Wi-Fi", "Water", "Room cleaning twice a week", "Washing machine"],
+  "costs": {
+    "depositMonths": 2,
+    "electricity": "Extra, shared by the people in the room as per the meter",
+    "noticeDays": 30
+  },
+  "food": {
+    "included": false,
+    "note": "Meals are not included. There is a shared kitchen with a fridge and a gas stove, and tiffin delivery is welcome."
+  },
+  "rules": [
+    { "title": "Gate closes at 10:30 PM", "detail": "Call us first if you will be later, such as for exams or a train." },
+    { "title": "Guests", "detail": "Friends can visit the common room until 8 PM. Overnight guests are not allowed, but parents can stay one night if you tell us first." },
+    { "title": "No smoking or alcohol", "detail": "This applies everywhere in the building, the terrace included." },
+    { "title": "Quiet hours", "detail": "Please keep music and calls low from 10 PM to 7 AM." },
+    { "title": "Documents", "detail": "Bring your Aadhaar card, college ID and two photos when you move in." }
+  ],
+  "parking": "Free two-wheeler parking inside the gate",
+  "visits": {
+    "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    "slots": ["10 AM to 12 PM", "12 PM to 3 PM", "4 PM to 7 PM"],
+    "maxDaysAhead": 21
+  },
+  "shareReadsWith": ["http://127.0.0.1:8080"]
+}

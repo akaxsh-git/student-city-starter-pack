@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "green_nest_pg",
+      "front_man": "pg_assistant",
+      "aliases": [
+        "green_nest_pg",
+        "pg_assistant"
+      ],
+      "url": "green_nest_pg"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

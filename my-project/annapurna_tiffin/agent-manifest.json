@@ -1,0 +1,80 @@
+{
+  "brand": "Annapurna Tiffin Assistant",
+  "networks": [
+    {
+      "name": "annapurna_tiffin",
+      "front_man": "tiffin_assistant",
+      "hocon": "./annapurna_tiffin.network.json",
+      "description": "Ask about veg and non-veg monthly plans, the menu and delivery areas at Annapurna Tiffin in Kothrud, Pune, and start a trial.",
+      "tags": [
+        "agentified-website",
+        "tiffin",
+        "pune"
+      ],
+      "sample_queries": [
+        "What is your cheapest veg plan, and what does the trial cost?",
+        "What is on the menu on Thursday for a non-veg student?",
+        "Do you deliver to Warje, and when does lunch arrive?",
+        "What if I need to skip a meal?",
+        "Can you also find me a PG and a scooter?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "This site's assistant calls no other sites."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "annapurna_tiffin",
+    "front_man": "tiffin_assistant",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#b45309"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "annapurna_tiffin",
+        "front_man": "tiffin_assistant",
+        "aliases": [
+          "annapurna_tiffin",
+          "tiffin_assistant"
+        ],
+        "url": "annapurna_tiffin"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_tiffin_info",
+      "show_plans",
+      "start_trial"
+    ]
+  }
+}

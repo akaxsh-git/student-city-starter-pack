@@ -1,0 +1,126 @@
+{
+  "id": "sai_residency",
+  "name": "Sai Residency",
+  "color": "#6d28d9",
+  "tagline": "A student-friendly PG in Koramangala, with a short walk to cafes and a metro bus stop.",
+  "about": "A four-storey building with a warden on each floor. It has housed students and interns for over ten years, and rooms are cleaned three times a week.",
+  "openTo": "Boys and girls, on separate floors",
+  "address": "5th Block, near Jyoti Nivas College road",
+  "area": "Koramangala",
+  "city": "Bengaluru",
+  "contact": {
+    "phone": "+91 00000 00003",
+    "email": "sairesidency@example.com",
+    "hours": "8 AM to 9 PM, every day"
+  },
+  "nearbyColleges": [
+    {
+      "name": "Jyoti Nivas College",
+      "distanceKm": 1,
+      "howToReach": "About 12 minutes on foot"
+    },
+    {
+      "name": "Christ University",
+      "distanceKm": 3.5,
+      "howToReach": "About 20 minutes by bus"
+    },
+    {
+      "name": "St. John's Medical College",
+      "distanceKm": 2,
+      "howToReach": "About 10 minutes by auto"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "single",
+      "name": "Single Room",
+      "sharing": 1,
+      "rentPerMonth": 15000,
+      "bedsFree": 1,
+      "features": [
+        "Attached bathroom",
+        "Study table and chair",
+        "Wardrobe"
+      ]
+    },
+    {
+      "id": "double",
+      "name": "Double Sharing Room",
+      "sharing": 2,
+      "rentPerMonth": 10000,
+      "bedsFree": 4,
+      "features": [
+        "Attached bathroom",
+        "A study table and cupboard each"
+      ]
+    },
+    {
+      "id": "triple",
+      "name": "Triple Sharing Room",
+      "sharing": 3,
+      "rentPerMonth": 7500,
+      "bedsFree": 0,
+      "features": [
+        "Shared bathroom on the floor",
+        "A cupboard each"
+      ]
+    }
+  ],
+  "includedInRent": [
+    "Wi-Fi",
+    "Water",
+    "Room cleaning twice a week",
+    "Washing machine"
+  ],
+  "costs": {
+    "depositMonths": 2,
+    "electricity": "Extra, shared by the people in the room as per the meter",
+    "noticeDays": 30
+  },
+  "food": {
+    "included": false,
+    "note": "Meals are not included. There is a shared pantry, and tiffin delivery is welcome."
+  },
+  "rules": [
+    {
+      "title": "Gate closes at 10:30 PM",
+      "detail": "Call us first if you will be later, such as for exams or a train."
+    },
+    {
+      "title": "Guests",
+      "detail": "Friends can visit the common room until 8 PM. Overnight guests are not allowed, but parents can stay one night if you tell us first."
+    },
+    {
+      "title": "No smoking or alcohol",
+      "detail": "This applies everywhere in the building, the terrace included."
+    },
+    {
+      "title": "Quiet hours",
+      "detail": "Please keep music and calls low from 10 PM to 7 AM."
+    },
+    {
+      "title": "Documents",
+      "detail": "Bring your Aadhaar card, college ID and two photos when you move in."
+    }
+  ],
+  "parking": "Free two-wheeler parking inside the gate",
+  "visits": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "slots": [
+      "10 AM to 12 PM",
+      "12 PM to 3 PM",
+      "4 PM to 7 PM"
+    ],
+    "maxDaysAhead": 21
+  },
+  "shareReadsWith": [
+    "http://127.0.0.1:8080"
+  ]
+}

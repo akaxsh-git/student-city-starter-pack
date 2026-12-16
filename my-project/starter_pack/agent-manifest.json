@@ -1,0 +1,86 @@
+{
+  "brand": "Student City Starter Pack Assistant",
+  "networks": [
+    {
+      "name": "starter_pack",
+      "front_man": "starter_pack_assistant",
+      "hocon": "./starter_pack.network.json",
+      "description": "Plans a move to a new city: asks the PGs, tiffin services and scooter shops in the student's city, compares them and totals the month against the budget.",
+      "tags": [
+        "agentified-website",
+        "student-hub",
+        "directory"
+      ],
+      "sample_queries": [
+        "I'm moving to Pune for MIT World Peace University. My budget is 20000 a month and I eat veg. What do you suggest?",
+        "Compare the PGs in Pune for me.",
+        "Is there a PG and a tiffin in Bengaluru?",
+        "Can you book the PG and the scooter for me?",
+        "I'm moving to Delhi. What can you find?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "http://localhost:8081",
+    "http://localhost:8082",
+    "http://localhost:8083",
+    "http://localhost:8084",
+    "http://localhost:8085"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "This site's assistant calls the provider sites in allowed_peers after the visitor agrees."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "starter_pack",
+    "front_man": "starter_pack_assistant",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#0f766e"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "starter_pack",
+        "front_man": "starter_pack_assistant",
+        "aliases": [
+          "starter_pack",
+          "starter_pack_assistant"
+        ],
+        "url": "starter_pack"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_profile",
+      "get_directory",
+      "total_cost"
+    ]
+  }
+}

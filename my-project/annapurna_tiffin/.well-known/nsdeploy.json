@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "annapurna_tiffin",
+      "front_man": "tiffin_assistant",
+      "aliases": [
+        "annapurna_tiffin",
+        "tiffin_assistant"
+      ],
+      "url": "annapurna_tiffin"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

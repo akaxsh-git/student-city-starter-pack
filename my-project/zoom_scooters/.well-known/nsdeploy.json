@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "zoom_scooters",
+      "front_man": "scooter_assistant",
+      "aliases": [
+        "zoom_scooters",
+        "scooter_assistant"
+      ],
+      "url": "zoom_scooters"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

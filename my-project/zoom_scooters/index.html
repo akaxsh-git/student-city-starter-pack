@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Monthly scooter rental for students, with a helmet and insurance included.">
+    <title>Scooter rental</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="js/app.js"></script>
+    <script type="module" src="site.js"></script>
+  </head>
+  <body>
+    <!-- Every fact on this page comes from scooter-data.json. js/scooter-page.js fills it in. -->
+    <header>
+      <a id="brand" class="brand" href="index.html">Scooters</a>
+      <nav aria-label="Main navigation">
+        <a href="#scooters">Scooters</a>
+        <a href="#need">What you need</a>
+        <a href="#rules">Rules</a>
+        <a href="#pickup">Book a pickup</a>
+        <a href="#assistant">Ask us</a>
+      </nav>
+    </header>
+    <main>
+      <p id="load-error" class="load-error" role="alert" hidden></p>
+      <noscript><p class="load-error">Please turn on JavaScript to see the scooters and prices.</p></noscript>
+
+      <section class="intro" aria-labelledby="welcome">
+        <p id="place" class="eyebrow"></p>
+        <h1 id="welcome">Welcome</h1>
+        <p id="tagline"></p>
+        <ul id="highlights" class="highlights"></ul>
+        <p class="note">Demo site for a student project. This shop is made up, and pickup bookings are not sent to anyone.</p>
+      </section>
+
+      <section id="scooters" aria-labelledby="scooters-heading">
+        <h2 id="scooters-heading">Scooters to rent by the month</h2>
+        <form id="scooter-filter" class="filter" novalidate>
+          <div class="field">
+            <label for="filter-kind">Kind</label>
+            <select id="filter-kind">
+              <option value="">Petrol and electric</option>
+              <option value="petrol">Petrol</option>
+              <option value="electric">Electric</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="filter-price">Budget (₹ a month)</label>
+            <input id="filter-price" type="number" inputmode="numeric" min="0" step="100" placeholder="Any">
+          </div>
+        </form>
+        <p id="scooter-note" class="note" role="status"></p>
+        <div id="scooter-list" class="room-list"></div>
+      </section>
+
+      <div class="two-columns">
+        <section id="need" aria-labelledby="need-heading">
+          <h2 id="need-heading">What you need</h2>
+          <ul id="document-list" class="cards"></ul>
+          <dl id="cost-list" class="summary"></dl>
+        </section>
+        <section id="rules" aria-labelledby="rules-heading">
+          <h2 id="rules-heading">Good to know</h2>
+          <ul id="rule-list" class="cards"></ul>
+        </section>
+      </div>
+
+      <section id="pickup" class="panel" aria-labelledby="pickup-heading">
+        <h2 id="pickup-heading">Book a pickup</h2>
+        <p id="pickup-intro"></p>
+        <form id="pickup-form" novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="pickup-scooterId">Scooter</label>
+              <select id="pickup-scooterId" aria-describedby="pickup-scooterId-error">
+                <option value="">Choose a scooter</option>
+              </select>
+              <p id="pickup-scooterId-error" class="field-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="pickup-months">For how many months</label>
+              <select id="pickup-months" aria-describedby="pickup-months-error">
+                <option value="">Choose</option>
+              </select>
+              <p id="pickup-months-error" class="field-error" hidden></p>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="pickup-date">Pickup date</label>
+              <select id="pickup-date" aria-describedby="pickup-date-error">
+                <option value="">Choose a date</option>
+              </select>
+              <p id="pickup-date-error" class="field-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="pickup-slot">Time</label>
+              <select id="pickup-slot" aria-describedby="pickup-slot-error">
+                <option value="">Choose a time</option>
+              </select>
+              <p id="pickup-slot-error" class="field-error" hidden></p>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="pickup-name">Your name</label>
+              <input id="pickup-name" autocomplete="name" maxlength="60" aria-describedby="pickup-name-error">
+              <p id="pickup-name-error" class="field-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="pickup-phone">Mobile number</label>
+              <input id="pickup-phone" type="tel" autocomplete="tel" maxlength="20" aria-describedby="pickup-phone-error">
+              <p id="pickup-phone-error" class="field-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="pickup-hasLicence">Do you hold a two-wheeler licence?</label>
+              <select id="pickup-hasLicence" aria-describedby="pickup-hasLicence-error">
+                <option value="">Choose</option>
+                <option value="yes">Yes, a valid one</option>
+                <option value="no">No</option>
+              </select>
+              <p id="pickup-hasLicence-error" class="field-error" hidden></p>
+            </div>
+          </div>
+          <label for="pickup-note">Anything we should know? (optional)</label>
+          <textarea id="pickup-note" rows="2" maxlength="300" placeholder="I'll come with a friend..."></textarea>
+          <button type="submit">Book my pickup</button>
+        </form>
+        <div id="pickup-done" class="confirmation" tabindex="-1" hidden></div>
+      </section>
+
+      <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+        <h2 id="assistant-heading">Ask our assistant</h2>
+        <p>It can find a scooter for your budget, explain what you need to bring and pay, and book a pickup for you.</p>
+        <p class="assistant-note">Your messages and this page's data go to the AI provider you choose in the settings below. You confirm a pickup before it is booked.</p>
+        <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-tools">
+            <div data-ns-slot="agents"></div>
+            <details class="assistant-settings">
+              <summary>⚙ AI model settings</summary>
+              <div data-ns-slot="settings"></div>
+            </details>
+          </div>
+          <div data-ns-slot="chat"></div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p id="footer-address"></p>
+      <p id="footer-contact"></p>
+    </footer>
+  </body>
+</html>

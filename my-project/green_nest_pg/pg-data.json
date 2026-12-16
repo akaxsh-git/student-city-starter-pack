@@ -1,0 +1,126 @@
+{
+  "id": "green_nest_pg",
+  "name": "Green Nest PG",
+  "color": "#166534",
+  "tagline": "A bright, plant-filled PG in Viman Nagar, close to the colleges on the east side.",
+  "about": "Run by two former hostel wardens who wanted a PG that feels like a calm shared flat. Common areas have plants and a reading corner, and the kitchen is open all day.",
+  "openTo": "Girls only",
+  "address": "Lane 2, near Phoenix Marketcity",
+  "area": "Viman Nagar",
+  "city": "Pune",
+  "contact": {
+    "phone": "+91 00000 00002",
+    "email": "greennest@example.com",
+    "hours": "9 AM to 8 PM, every day"
+  },
+  "nearbyColleges": [
+    {
+      "name": "Symbiosis Institute of Technology",
+      "distanceKm": 9,
+      "howToReach": "About 30 minutes by bus"
+    },
+    {
+      "name": "Symbiosis Law School",
+      "distanceKm": 9,
+      "howToReach": "About 30 minutes by bus"
+    },
+    {
+      "name": "Airport Road colleges cluster",
+      "distanceKm": 3,
+      "howToReach": "About 15 minutes by scooter"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "single",
+      "name": "Single Room",
+      "sharing": 1,
+      "rentPerMonth": 13500,
+      "bedsFree": 2,
+      "features": [
+        "Attached bathroom",
+        "Air conditioning",
+        "Study table and chair"
+      ]
+    },
+    {
+      "id": "double",
+      "name": "Double Sharing Room",
+      "sharing": 2,
+      "rentPerMonth": 9500,
+      "bedsFree": 1,
+      "features": [
+        "Attached bathroom",
+        "A study table and cupboard each"
+      ]
+    },
+    {
+      "id": "triple",
+      "name": "Triple Sharing Room",
+      "sharing": 3,
+      "rentPerMonth": 7000,
+      "bedsFree": 3,
+      "features": [
+        "Shared bathroom on the floor",
+        "A cupboard each"
+      ]
+    }
+  ],
+  "includedInRent": [
+    "Wi-Fi",
+    "Water",
+    "Room cleaning twice a week",
+    "Washing machine"
+  ],
+  "costs": {
+    "depositMonths": 2,
+    "electricity": "Extra, shared by the people in the room as per the meter",
+    "noticeDays": 30
+  },
+  "food": {
+    "included": true,
+    "note": "Breakfast and dinner are included. Lunch is not, and tiffin delivery is welcome."
+  },
+  "rules": [
+    {
+      "title": "Gate closes at 10:30 PM",
+      "detail": "Call us first if you will be later, such as for exams or a train."
+    },
+    {
+      "title": "Guests",
+      "detail": "Friends can visit the common room until 8 PM. Overnight guests are not allowed, but parents can stay one night if you tell us first."
+    },
+    {
+      "title": "No smoking or alcohol",
+      "detail": "This applies everywhere in the building, the terrace included."
+    },
+    {
+      "title": "Quiet hours",
+      "detail": "Please keep music and calls low from 10 PM to 7 AM."
+    },
+    {
+      "title": "Documents",
+      "detail": "Bring your Aadhaar card, college ID and two photos when you move in."
+    }
+  ],
+  "parking": "Free two-wheeler parking inside the gate",
+  "visits": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "slots": [
+      "10 AM to 12 PM",
+      "12 PM to 3 PM",
+      "4 PM to 7 PM"
+    ],
+    "maxDaysAhead": 21
+  },
+  "shareReadsWith": [
+    "http://127.0.0.1:8080"
+  ]
+}

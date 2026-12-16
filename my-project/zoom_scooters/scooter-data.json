@@ -1,0 +1,65 @@
+{
+  "id": "zoom_scooters",
+  "name": "Zoom Scooters",
+  "color": "#1d4ed8",
+  "tagline": "Monthly scooter rental for students, a short walk from Deccan.",
+  "about": "A small shop that rents petrol and electric scooters by the month to students and young workers. Every scooter comes with a helmet, insurance and a basic service, so there is nothing extra to arrange.",
+  "address": "Lane 3, Apte Road",
+  "area": "Deccan",
+  "city": "Pune",
+  "contact": {
+    "phone": "+91 00000 00003",
+    "email": "zoom@example.com",
+    "hours": "9 AM to 7 PM, Monday to Saturday"
+  },
+  "scooters": [
+    {
+      "id": "activa",
+      "name": "Honda Activa 125",
+      "kind": "petrol",
+      "pricePerMonth": 2800,
+      "free": 4,
+      "includedKm": 800,
+      "extraKmRate": 2,
+      "features": ["Helmet included", "Storage under the seat", "Easy for new riders"]
+    },
+    {
+      "id": "jupiter",
+      "name": "TVS Jupiter",
+      "kind": "petrol",
+      "pricePerMonth": 2600,
+      "free": 0,
+      "includedKm": 800,
+      "extraKmRate": 2,
+      "features": ["Helmet included", "Large boot space"]
+    },
+    {
+      "id": "ola-s1",
+      "name": "Ola S1 (electric)",
+      "kind": "electric",
+      "pricePerMonth": 3200,
+      "free": 2,
+      "includedKm": 1000,
+      "extraKmRate": 1,
+      "features": ["Helmet included", "About 120 km on a full charge", "Charger provided for your room"]
+    }
+  ],
+  "deposit": 3000,
+  "months": { "min": 1, "max": 11 },
+  "documents": ["Valid two-wheeler driving licence", "Aadhaar card", "College ID or admission letter", "Two passport photos"],
+  "includedInRent": ["Helmet", "Insurance", "A basic service every 2 months", "Roadside help"],
+  "fuel": "A petrol scooter comes with a full tank and goes back with a full tank. An electric scooter comes fully charged.",
+  "rules": [
+    { "title": "Licence needed", "detail": "Only the person named on the rental may ride, and they must hold a valid two-wheeler licence. We check it at pickup." },
+    { "title": "Kilometres", "detail": "Each scooter has a monthly limit of kilometres. Extra kilometres are charged at the rate shown on the scooter, when you return it." },
+    { "title": "Deposit", "detail": "The deposit is returned in full on the day you return the scooter in the same condition, less any fines or damage." },
+    { "title": "Fines", "detail": "Traffic fines during your rental are yours to pay." },
+    { "title": "Ending early", "detail": "Tell us 7 days before. Rent is charged for whole months." }
+  ],
+  "pickup": {
+    "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    "slots": ["9 AM to 11 AM", "11 AM to 2 PM", "3 PM to 6 PM"],
+    "maxDaysAhead": 14
+  },
+  "shareReadsWith": ["http://127.0.0.1:8080"]
+}

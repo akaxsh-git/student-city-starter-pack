@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Moving to a new city for college? Find a PG, a tiffin service and a scooter rental from local providers, all in one place.">
+    <title>Student City Starter Pack</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="js/app.js"></script>
+    <script type="module" src="site.js"></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="index.html">Student City Starter Pack</a>
+      <nav aria-label="Main navigation">
+        <a href="#you">About you</a>
+        <a href="#providers">Providers</a>
+        <a href="#assistant">Plan with the assistant</a>
+      </nav>
+    </header>
+    <main>
+      <p id="load-error" class="load-error" role="alert" hidden></p>
+      <noscript><p class="load-error">Please turn on JavaScript to see the providers in your city.</p></noscript>
+
+      <section class="intro" aria-labelledby="welcome">
+        <p class="eyebrow">For students moving to a new city</p>
+        <h1 id="welcome">A PG, a tiffin and a scooter, sorted</h1>
+        <p>There is no central platform here. Every PG, tiffin kitchen and scooter shop runs its own website with its own assistant. Your assistant asks only the ones in your city, compares them, and adds up what you would pay a month.</p>
+        <p class="note">Demo site for a student project. The providers are made up, and nothing is booked here: you confirm each visit, trial or pickup on that provider's own page.</p>
+      </section>
+
+      <section id="you" class="panel" aria-labelledby="you-heading">
+        <h2 id="you-heading">About you</h2>
+        <form id="profile-form" novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="profile-city">City you are moving to</label>
+              <select id="profile-city"><option value="">Choose a city</option></select>
+            </div>
+            <div class="field">
+              <label for="profile-college">Your college</label>
+              <input id="profile-college" maxlength="80" autocomplete="off">
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="profile-budget">Total budget (₹ a month)</label>
+              <input id="profile-budget" type="number" inputmode="numeric" min="0" step="500">
+            </div>
+            <div class="field">
+              <label for="profile-diet">Food</label>
+              <select id="profile-diet">
+                <option value="">No preference</option>
+                <option value="veg">Vegetarian</option>
+                <option value="non-veg">Non-vegetarian</option>
+              </select>
+            </div>
+          </div>
+        </form>
+        <p class="note">The assistant reads these four answers. They stay in this tab.</p>
+      </section>
+
+      <section id="providers" aria-labelledby="providers-heading">
+        <h2 id="providers-heading">Providers in your city</h2>
+        <p id="providers-note" class="note" role="status"></p>
+        <div id="provider-list"></div>
+      </section>
+
+      <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+        <h2 id="assistant-heading">Plan with the assistant</h2>
+        <p>It asks the providers in your city, compares them, and shows the total a month against your budget. You book each one yourself, on its own page.</p>
+        <p class="assistant-note">Your messages go to the AI provider you choose in the settings below. Each time the assistant wants to ask a provider, you are asked first.</p>
+        <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-tools">
+            <div data-ns-slot="agents"></div>
+            <details class="assistant-settings">
+              <summary>⚙ AI model settings</summary>
+              <div data-ns-slot="settings"></div>
+            </details>
+          </div>
+          <div data-ns-slot="chat"></div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>Student City Starter Pack · an open agentic web demo</p>
+    </footer>
+  </body>
+</html>

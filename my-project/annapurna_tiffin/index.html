@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Monthly tiffin plans for students: veg and non-veg, with a short trial first.">
+    <title>Tiffin service</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="js/app.js"></script>
+    <script type="module" src="site.js"></script>
+  </head>
+  <body>
+    <!-- Every fact on this page comes from tiffin-data.json. js/tiffin-page.js fills it in. -->
+    <header>
+      <a id="brand" class="brand" href="index.html">Tiffin</a>
+      <nav aria-label="Main navigation">
+        <a href="#plans">Plans</a>
+        <a href="#menu">Menu</a>
+        <a href="#delivery">Delivery</a>
+        <a href="#rules">Rules</a>
+        <a href="#trial">Start a trial</a>
+        <a href="#assistant">Ask us</a>
+      </nav>
+    </header>
+    <main>
+      <p id="load-error" class="load-error" role="alert" hidden></p>
+      <noscript><p class="load-error">Please turn on JavaScript to see the plans and prices.</p></noscript>
+
+      <section class="intro" aria-labelledby="welcome">
+        <p id="place" class="eyebrow"></p>
+        <h1 id="welcome">Welcome</h1>
+        <p id="tagline"></p>
+        <ul id="highlights" class="highlights"></ul>
+        <p class="note">Demo site for a student project. This tiffin service is made up, and trial requests are not sent to anyone.</p>
+      </section>
+
+      <section id="plans" aria-labelledby="plans-heading">
+        <h2 id="plans-heading">Monthly plans</h2>
+        <form id="plan-filter" class="filter" novalidate>
+          <div class="field">
+            <label for="filter-diet">Diet</label>
+            <select id="filter-diet">
+              <option value="">Veg and non-veg</option>
+              <option value="veg">Veg</option>
+              <option value="non-veg">Non-veg</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="filter-price">Budget (₹ a month)</label>
+            <input id="filter-price" type="number" inputmode="numeric" min="0" step="100" placeholder="Any">
+          </div>
+        </form>
+        <p id="plan-note" class="note" role="status"></p>
+        <div id="plan-list" class="room-list"></div>
+      </section>
+
+      <section id="menu" aria-labelledby="menu-heading">
+        <h2 id="menu-heading">This week's menu</h2>
+        <div class="filter">
+          <div class="field">
+            <label for="menu-diet">Show the menu for</label>
+            <select id="menu-diet">
+              <option value="veg">Veg</option>
+              <option value="non-veg">Non-veg</option>
+            </select>
+          </div>
+        </div>
+        <table class="menu-table">
+          <thead>
+            <tr><th scope="col">Day</th><th scope="col">Lunch</th><th scope="col">Dinner</th></tr>
+          </thead>
+          <tbody id="menu-rows"></tbody>
+        </table>
+      </section>
+
+      <div class="two-columns">
+        <section id="delivery" aria-labelledby="delivery-heading">
+          <h2 id="delivery-heading">Where we deliver</h2>
+          <ul id="area-list" class="highlights left"></ul>
+          <dl id="delivery-list" class="summary"></dl>
+        </section>
+        <section id="rules" aria-labelledby="rules-heading">
+          <h2 id="rules-heading">How it works</h2>
+          <ul id="rule-list" class="cards"></ul>
+        </section>
+      </div>
+
+      <section id="trial" class="panel" aria-labelledby="trial-heading">
+        <h2 id="trial-heading">Try it first</h2>
+        <p id="trial-intro"></p>
+        <form id="trial-form" novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="trial-planId">Plan</label>
+              <select id="trial-planId" aria-describedby="trial-planId-error">
+                <option value="">Choose a plan</option>
+              </select>
+              <p id="trial-planId-error" class="field-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="trial-startDate">Starts on</label>
+              <select id="trial-startDate" aria-describedby="trial-startDate-error">
+                <option value="">Choose a date</option>
+              </select>
+              <p id="trial-startDate-error" class="field-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="trial-area">Your area</label>
+              <select id="trial-area" aria-describedby="trial-area-error">
+                <option value="">Choose your area</option>
+              </select>
+              <p id="trial-area-error" class="field-error" hidden></p>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="trial-name">Your name</label>
+              <input id="trial-name" autocomplete="name" maxlength="60" aria-describedby="trial-name-error">
+              <p id="trial-name-error" class="field-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="trial-phone">Mobile number</label>
+              <input id="trial-phone" type="tel" autocomplete="tel" maxlength="20" aria-describedby="trial-phone-error">
+              <p id="trial-phone-error" class="field-error" hidden></p>
+            </div>
+          </div>
+          <label for="trial-address">Delivery address</label>
+          <input id="trial-address" autocomplete="street-address" maxlength="150" placeholder="Building, flat number, landmark" aria-describedby="trial-address-error">
+          <p id="trial-address-error" class="field-error" hidden></p>
+          <label for="trial-note">Anything we should know? (optional)</label>
+          <textarea id="trial-note" rows="2" maxlength="300" placeholder="Less spicy, no onion..."></textarea>
+          <button type="submit">Start my trial</button>
+        </form>
+        <div id="trial-done" class="confirmation" tabindex="-1" hidden></div>
+      </section>
+
+      <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+        <h2 id="assistant-heading">Ask our assistant</h2>
+        <p>It can find a plan for your diet and budget, tell you what is on the menu, check that we deliver to you, and start a trial for you.</p>
+        <p class="assistant-note">Your messages and this page's data go to the AI provider you choose in the settings below. You confirm a trial before it is started.</p>
+        <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-tools">
+            <div data-ns-slot="agents"></div>
+            <details class="assistant-settings">
+              <summary>⚙ AI model settings</summary>
+              <div data-ns-slot="settings"></div>
+            </details>
+          </div>
+          <div data-ns-slot="chat"></div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p id="footer-address"></p>
+      <p id="footer-contact"></p>
+    </footer>
+  </body>
+</html>

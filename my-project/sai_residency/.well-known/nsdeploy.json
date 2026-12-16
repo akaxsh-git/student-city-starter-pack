@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "sai_residency",
+      "front_man": "pg_assistant",
+      "aliases": [
+        "sai_residency",
+        "pg_assistant"
+      ],
+      "url": "sai_residency"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

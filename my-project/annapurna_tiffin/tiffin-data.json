@@ -1,0 +1,80 @@
+{
+  "id": "annapurna_tiffin",
+  "name": "Annapurna Tiffin",
+  "color": "#b45309",
+  "tagline": "Home-style tiffin, delivered to your door in Kothrud.",
+  "about": "A family kitchen cooking fresh meals every day for students and working people. Less oil, no food colour, and a menu that changes through the week so it never feels like the same plate twice.",
+  "address": "Shop 4, Karve Road",
+  "area": "Kothrud",
+  "city": "Pune",
+  "servesAreas": ["Kothrud", "Karve Nagar", "Erandwadi", "Warje"],
+  "contact": {
+    "phone": "+91 00000 00002",
+    "email": "annapurna@example.com",
+    "hours": "8 AM to 8 PM, Monday to Saturday"
+  },
+  "delivery": {
+    "fee": "Free inside the areas we serve",
+    "windows": { "Lunch": "12:00 PM to 1:00 PM", "Dinner": "7:30 PM to 8:30 PM" },
+    "container": "Steel dabba, which the delivery person collects the next day"
+  },
+  "plans": [
+    {
+      "id": "veg-lunch",
+      "name": "Veg Lunch",
+      "diet": "veg",
+      "meals": ["Lunch"],
+      "pricePerMonth": 2800,
+      "trialPricePerMeal": 90,
+      "description": "Dal or sabzi, 4 chapatis, rice and salad."
+    },
+    {
+      "id": "veg-both",
+      "name": "Veg Lunch and Dinner",
+      "diet": "veg",
+      "meals": ["Lunch", "Dinner"],
+      "pricePerMonth": 5200,
+      "trialPricePerMeal": 90,
+      "description": "The same plate for lunch and dinner, with a different sabzi at night."
+    },
+    {
+      "id": "nonveg-lunch",
+      "name": "Non-veg Lunch",
+      "diet": "non-veg",
+      "meals": ["Lunch"],
+      "pricePerMonth": 3400,
+      "trialPricePerMeal": 110,
+      "description": "Egg or chicken on four days a week and veg on the other two."
+    },
+    {
+      "id": "nonveg-both",
+      "name": "Non-veg Lunch and Dinner",
+      "diet": "non-veg",
+      "meals": ["Lunch", "Dinner"],
+      "pricePerMonth": 6300,
+      "trialPricePerMeal": 110,
+      "description": "Egg or chicken on four days a week at both meals, and veg on the other two."
+    }
+  ],
+  "menu": [
+    { "day": "Monday", "Lunch": { "veg": "Aloo gobi, dal tadka, 4 chapatis, rice, salad", "non-veg": "Egg curry, dal, 4 chapatis, rice, salad" }, "Dinner": { "veg": "Paneer bhurji, 4 chapatis, jeera rice", "non-veg": "Egg bhurji, 4 chapatis, jeera rice" } },
+    { "day": "Tuesday", "Lunch": { "veg": "Matki usal, dal, 4 chapatis, rice, salad", "non-veg": "Chicken curry, 4 chapatis, rice, salad" }, "Dinner": { "veg": "Mixed veg, 4 chapatis, khichdi", "non-veg": "Chicken sukka, 4 chapatis, khichdi" } },
+    { "day": "Wednesday", "Lunch": { "veg": "Bhendi fry, varan, 4 chapatis, rice, salad", "non-veg": "Egg curry, varan, 4 chapatis, rice, salad" }, "Dinner": { "veg": "Dal fry, 4 chapatis, jeera rice", "non-veg": "Egg masala, 4 chapatis, jeera rice" } },
+    { "day": "Thursday", "Lunch": { "veg": "Chole, 4 chapatis, rice, salad", "non-veg": "Chicken curry, 4 chapatis, rice, salad" }, "Dinner": { "veg": "Lauki sabzi, 4 chapatis, dal khichdi", "non-veg": "Chicken sukka, 4 chapatis, dal khichdi" } },
+    { "day": "Friday", "Lunch": { "veg": "Paneer masala, dal, 4 chapatis, rice, salad", "non-veg": "Paneer masala, dal, 4 chapatis, rice, salad" }, "Dinner": { "veg": "Aloo matar, 4 chapatis, jeera rice", "non-veg": "Aloo matar, 4 chapatis, jeera rice" } },
+    { "day": "Saturday", "Lunch": { "veg": "Veg pulao, raita, papad, sweet", "non-veg": "Chicken pulao, raita, papad, sweet" }, "Dinner": { "veg": "Pav bhaji, salad", "non-veg": "Pav bhaji, salad" } }
+  ],
+  "rules": [
+    { "title": "Skipping a meal", "detail": "Tell us by 8 PM the day before and the meal is added to the end of your month." },
+    { "title": "Closed on Sundays", "detail": "There are no Sunday meals, and the monthly price already counts for that." },
+    { "title": "Festival days", "detail": "We close on a few big festivals and tell you a week ahead. Those meals are added to the end of your month too." },
+    { "title": "Plan changes", "detail": "You can move between veg and non-veg at the start of any month." },
+    { "title": "Paying", "detail": "A trial is paid on the first delivery. A monthly plan is paid in advance by UPI after your trial." }
+  ],
+  "trial": {
+    "days": 3,
+    "startDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    "maxDaysAhead": 14
+  },
+  "shareReadsWith": ["http://127.0.0.1:8080"]
+}

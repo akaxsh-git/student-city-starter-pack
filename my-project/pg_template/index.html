@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A PG for students: rooms, rent, house rules and visits.">
+    <title>Student PG</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="js/app.js"></script>
+    <script type="module" src="site.js"></script>
+  </head>
+  <body>
+    <!-- Every fact on this page comes from pg-data.json. js/pg-page.js fills it in. -->
+    <header>
+      <a id="brand" class="brand" href="index.html">Student PG</a>
+      <nav aria-label="Main navigation">
+        <a href="#rooms">Rooms</a>
+        <a href="#nearby">Colleges</a>
+        <a href="#costs">Costs</a>
+        <a href="#rules">Rules</a>
+        <a href="#visit">Visit us</a>
+        <a href="#assistant">Ask us</a>
+      </nav>
+    </header>
+    <main>
+      <p id="load-error" class="load-error" role="alert" hidden></p>
+      <noscript><p class="load-error">Please turn on JavaScript to see this PG's rooms and rent.</p></noscript>
+
+      <section class="intro" aria-labelledby="welcome">
+        <p id="place" class="eyebrow"></p>
+        <h1 id="welcome">Welcome</h1>
+        <p id="tagline"></p>
+        <ul id="highlights" class="highlights"></ul>
+        <p class="note">Demo site for a student project. This PG is made up, and visit requests are not sent to anyone.</p>
+      </section>
+
+      <section id="rooms" aria-labelledby="rooms-heading">
+        <h2 id="rooms-heading">Rooms and rent</h2>
+        <form id="room-filter" class="filter" novalidate>
+          <div class="field">
+            <label for="filter-rent">Your budget for rent (₹ a month)</label>
+            <input id="filter-rent" type="number" inputmode="numeric" min="0" step="500" placeholder="Any">
+          </div>
+          <div class="field">
+            <label for="filter-sharing">Sharing</label>
+            <select id="filter-sharing">
+              <option value="">Any</option>
+            </select>
+          </div>
+        </form>
+        <p id="room-note" class="note" role="status"></p>
+        <div id="room-list" class="room-list"></div>
+      </section>
+
+      <div class="two-columns">
+        <section id="nearby" aria-labelledby="nearby-heading">
+          <h2 id="nearby-heading">Colleges nearby</h2>
+          <ul id="college-list" class="cards"></ul>
+        </section>
+        <section id="costs" aria-labelledby="costs-heading">
+          <h2 id="costs-heading">What you pay</h2>
+          <dl id="cost-list" class="summary"></dl>
+        </section>
+      </div>
+
+      <section id="rules" aria-labelledby="rules-heading">
+        <h2 id="rules-heading">House rules</h2>
+        <ul id="rule-list" class="cards rule-cards"></ul>
+      </section>
+
+      <section id="visit" class="panel" aria-labelledby="visit-heading">
+        <h2 id="visit-heading">Come and see a room</h2>
+        <p>A visit is free and does not hold a bed. Pick a room and a time that suits you.</p>
+        <form id="visit-form" novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="visit-roomId">Room</label>
+              <select id="visit-roomId" aria-describedby="visit-roomId-error">
+                <option value="">Choose a room</option>
+              </select>
+              <p id="visit-roomId-error" class="field-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="visit-date">Date</label>
+              <select id="visit-date" aria-describedby="visit-date-error">
+                <option value="">Choose a date</option>
+              </select>
+              <p id="visit-date-error" class="field-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="visit-slot">Time</label>
+              <select id="visit-slot" aria-describedby="visit-slot-error">
+                <option value="">Choose a time</option>
+              </select>
+              <p id="visit-slot-error" class="field-error" hidden></p>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="visit-name">Your name</label>
+              <input id="visit-name" autocomplete="name" maxlength="60" aria-describedby="visit-name-error">
+              <p id="visit-name-error" class="field-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="visit-phone">Mobile number</label>
+              <input id="visit-phone" type="tel" autocomplete="tel" maxlength="20" aria-describedby="visit-phone-error">
+              <p id="visit-phone-error" class="field-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="visit-college">College (optional)</label>
+              <input id="visit-college" maxlength="80">
+            </div>
+          </div>
+          <label for="visit-note">Anything we should know? (optional)</label>
+          <textarea id="visit-note" rows="2" maxlength="300" placeholder="I'm coming with my parents..."></textarea>
+          <button type="submit">Request a visit</button>
+        </form>
+        <div id="visit-done" class="confirmation" tabindex="-1" hidden></div>
+      </section>
+
+      <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+        <h2 id="assistant-heading">Ask our assistant</h2>
+        <p>It can find a room for your budget, explain the costs and house rules, and request a visit for you.</p>
+        <p class="assistant-note">Your messages and this page's data go to the AI provider you choose in the settings below. You confirm a visit before it is requested.</p>
+        <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-tools">
+            <div data-ns-slot="agents"></div>
+            <details class="assistant-settings">
+              <summary>⚙ AI model settings</summary>
+              <div data-ns-slot="settings"></div>
+            </details>
+          </div>
+          <div data-ns-slot="chat"></div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p id="footer-address"></p>
+      <p id="footer-contact"></p>
+    </footer>
+  </body>
+</html>

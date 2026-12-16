@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "starter_pack",
+      "front_man": "starter_pack_assistant",
+      "aliases": [
+        "starter_pack",
+        "starter_pack_assistant"
+      ],
+      "url": "starter_pack"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

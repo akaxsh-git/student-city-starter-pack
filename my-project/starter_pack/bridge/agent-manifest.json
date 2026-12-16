@@ -1,0 +1,10 @@
+{
+  "networks": [
+    {
+      "name": "starter_pack"
+    }
+  ],
+  "actions": {
+    "version": 1
+  }
+}

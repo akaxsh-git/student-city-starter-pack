@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "sharma_pg",
+      "front_man": "pg_assistant",
+      "aliases": [
+        "sharma_pg",
+        "pg_assistant"
+      ],
+      "url": "sharma_pg"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

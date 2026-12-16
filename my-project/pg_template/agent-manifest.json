@@ -1,0 +1,80 @@
+{
+  "brand": "Sharma PG Assistant",
+  "networks": [
+    {
+      "name": "sharma_pg",
+      "front_man": "pg_assistant",
+      "hocon": "./sharma_pg.network.json",
+      "description": "Ask about rooms, rent, costs and house rules at Sharma PG in Kothrud, Pune, and request a visit.",
+      "tags": [
+        "agentified-website",
+        "student-pg",
+        "pune"
+      ],
+      "sample_queries": [
+        "Which is your cheapest room with a free bed, and what do I pay on the day I move in?",
+        "How far are you from MIT World Peace University?",
+        "Can my friends visit me, and when does the gate close?",
+        "I want to come and see a room. Which days can I visit?",
+        "Can you also arrange my tiffin and a scooter?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "This site's assistant calls no other sites."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "sharma_pg",
+    "front_man": "pg_assistant",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#9a3412"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "sharma_pg",
+        "front_man": "pg_assistant",
+        "aliases": [
+          "sharma_pg",
+          "pg_assistant"
+        ],
+        "url": "sharma_pg"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_pg_info",
+      "show_rooms",
+      "request_visit"
+    ]
+  }
+}

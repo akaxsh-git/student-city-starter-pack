@@ -1,0 +1,80 @@
+{
+  "brand": "Zoom Scooters Assistant",
+  "networks": [
+    {
+      "name": "zoom_scooters",
+      "front_man": "scooter_assistant",
+      "hocon": "./zoom_scooters.network.json",
+      "description": "Ask about scooters, rent, deposit and rules at Zoom Scooters in Deccan, Pune, and book a pickup.",
+      "tags": [
+        "agentified-website",
+        "scooter-rental",
+        "pune"
+      ],
+      "sample_queries": [
+        "What is your cheapest scooter that is free, and what do I pay on the day I pick it up?",
+        "Do you have an electric scooter, and how many kilometres are included?",
+        "What documents do I need to bring?",
+        "I want to pick up a scooter. Which days can I come?",
+        "Can you also find me a PG and a tiffin?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "This site's assistant calls no other sites."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "zoom_scooters",
+    "front_man": "scooter_assistant",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#1d4ed8"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "zoom_scooters",
+        "front_man": "scooter_assistant",
+        "aliases": [
+          "zoom_scooters",
+          "scooter_assistant"
+        ],
+        "url": "zoom_scooters"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_scooter_info",
+      "show_scooters",
+      "book_pickup"
+    ]
+  }
+}
