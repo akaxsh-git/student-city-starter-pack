@@ -41,7 +41,7 @@ test("a city with gaps says which kinds are missing", async () => {
 
 test("a city with gaps offers its join link, and a full city does not", async () => {
   const hub = await directory();
-  assert.match(hub.forCity("Bengaluru").joinLink, /^mailto:/);
+  assert.match(hub.forCity("Bengaluru").joinLink, /^https:\/\/github\.com\//);
   assert.equal(hub.forCity("Pune").joinLink, null);
 });
 

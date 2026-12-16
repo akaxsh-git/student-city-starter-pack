@@ -13,7 +13,7 @@
       ]
     },
     "Bengaluru": {
-      "joinLink": "mailto:hello@example.com",
+      "joinLink": "https://github.com/akaxsh-git/student-city-starter-pack/issues/new?title=Add+my+business+to+the+starter+pack",
       "pg": [
         { "name": "Sai Residency", "area": "Koramangala", "page": "https://scsp-sai-residency.netlify.app/", "network": "https://scsp-sai-residency.netlify.app/sai_residency" }
       ],
