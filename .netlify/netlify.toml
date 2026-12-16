@@ -1,0 +1,66 @@
+plugins = []
+redirects = []
+
+[functions]
+
+[functions."*"]
+
+[build]
+publish = "/Users/azrael07/student-city-starter-pack"
+publishOrigin = "default"
+
+[build.environment]
+
+[build.processing]
+
+[build.processing.css]
+
+[build.processing.html]
+
+[build.processing.images]
+
+[build.processing.js]
+
+[build.services]
+
+[[headers]]
+for = "/agent-manifest.json"
+
+[headers.values]
+Access-Control-Allow-Origin = "*"
+
+[[headers]]
+for = "/zoom_scooters.network.json"
+
+[headers.values]
+Access-Control-Allow-Origin = "*"
+
+[[headers]]
+for = "/links.json"
+
+[headers.values]
+Access-Control-Allow-Origin = "*"
+
+[[headers]]
+for = "/agent-mcp.json"
+
+[headers.values]
+Access-Control-Allow-Origin = "*"
+
+[[headers]]
+for = "/.well-known/nsdeploy-agent.json"
+
+[headers.values]
+Access-Control-Allow-Origin = "*"
+
+[[headers]]
+for = "/.well-known/nsdeploy.json"
+
+[headers.values]
+Access-Control-Allow-Origin = "*"
+
+[[headers]]
+for = "/runtime/sandbox-worker.js"
+
+[headers.values]
+Content-Security-Policy = "default-src 'none'; script-src blob:; connect-src 'none'; worker-src 'none'"

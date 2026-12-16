@@ -121,6 +121,6 @@
     "maxDaysAhead": 21
   },
   "shareReadsWith": [
-    "http://127.0.0.1:8080"
+    "https://scsp-hub.netlify.app"
   ]
 }

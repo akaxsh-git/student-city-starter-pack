@@ -76,5 +76,5 @@
     "startDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
     "maxDaysAhead": 14
   },
-  "shareReadsWith": ["http://127.0.0.1:8080"]
+  "shareReadsWith": ["https://scsp-hub.netlify.app"]
 }

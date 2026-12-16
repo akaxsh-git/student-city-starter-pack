@@ -61,5 +61,5 @@
     "slots": ["9 AM to 11 AM", "11 AM to 2 PM", "3 PM to 6 PM"],
     "maxDaysAhead": 14
   },
-  "shareReadsWith": ["http://127.0.0.1:8080"]
+  "shareReadsWith": ["https://scsp-hub.netlify.app"]
 }

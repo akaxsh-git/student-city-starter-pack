@@ -26,11 +26,11 @@
     "byok_router": "https://api.otari.ai/api/v1"
   },
   "allowed_peers": [
-    "http://localhost:8081",
-    "http://localhost:8082",
-    "http://localhost:8083",
-    "http://localhost:8084",
-    "http://localhost:8085"
+    "https://scsp-sharma-pg.netlify.app",
+    "https://scsp-green-nest-pg.netlify.app",
+    "https://scsp-annapurna-tiffin.netlify.app",
+    "https://scsp-zoom-scooters.netlify.app",
+    "https://scsp-sai-residency.netlify.app"
   ],
   "peer_policy": {
     "mode": "closed",

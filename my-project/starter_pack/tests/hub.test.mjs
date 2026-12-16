@@ -117,7 +117,7 @@ test("every provider in the directory is a real site that shares its reads with 
     assert.ok(site, `${provider.network} is not one of the built sites`);
     assert.equal(site.name, provider.name);
     assert.equal(site.city, provider.city);
-    assert.ok(site.shareReadsWith.includes("http://127.0.0.1:8080"), `${site.id} does not share reads with the hub`);
+    assert.ok(site.shareReadsWith.includes("https://scsp-hub.netlify.app"), `${site.id} does not share reads with the hub`);
   }
 });
 

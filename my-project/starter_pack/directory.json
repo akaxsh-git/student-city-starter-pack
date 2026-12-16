@@ -2,20 +2,20 @@
   "cities": {
     "Pune": {
       "pg": [
-        { "name": "Sharma PG", "area": "Kothrud", "page": "http://localhost:8081/", "network": "http://localhost:8081/sharma_pg" },
-        { "name": "Green Nest PG", "area": "Viman Nagar", "page": "http://localhost:8082/", "network": "http://localhost:8082/green_nest_pg" }
+        { "name": "Sharma PG", "area": "Kothrud", "page": "https://scsp-sharma-pg.netlify.app/", "network": "https://scsp-sharma-pg.netlify.app/sharma_pg" },
+        { "name": "Green Nest PG", "area": "Viman Nagar", "page": "https://scsp-green-nest-pg.netlify.app/", "network": "https://scsp-green-nest-pg.netlify.app/green_nest_pg" }
       ],
       "tiffin": [
-        { "name": "Annapurna Tiffin", "area": "Kothrud", "page": "http://localhost:8083/", "network": "http://localhost:8083/annapurna_tiffin" }
+        { "name": "Annapurna Tiffin", "area": "Kothrud", "page": "https://scsp-annapurna-tiffin.netlify.app/", "network": "https://scsp-annapurna-tiffin.netlify.app/annapurna_tiffin" }
       ],
       "scooter": [
-        { "name": "Zoom Scooters", "area": "Deccan", "page": "http://localhost:8084/", "network": "http://localhost:8084/zoom_scooters" }
+        { "name": "Zoom Scooters", "area": "Deccan", "page": "https://scsp-zoom-scooters.netlify.app/", "network": "https://scsp-zoom-scooters.netlify.app/zoom_scooters" }
       ]
     },
     "Bengaluru": {
       "joinLink": "mailto:hello@example.com",
       "pg": [
-        { "name": "Sai Residency", "area": "Koramangala", "page": "http://localhost:8085/", "network": "http://localhost:8085/sai_residency" }
+        { "name": "Sai Residency", "area": "Koramangala", "page": "https://scsp-sai-residency.netlify.app/", "network": "https://scsp-sai-residency.netlify.app/sai_residency" }
       ],
       "tiffin": [],
       "scooter": []

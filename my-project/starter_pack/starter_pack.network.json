@@ -17,11 +17,11 @@
     "version": 1
   },
   "link_labels": {
-    "http://localhost:8081/sharma_pg": "Sharma PG",
-    "http://localhost:8082/green_nest_pg": "Green Nest PG",
-    "http://localhost:8083/annapurna_tiffin": "Annapurna Tiffin",
-    "http://localhost:8084/zoom_scooters": "Zoom Scooters",
-    "http://localhost:8085/sai_residency": "Sai Residency"
+    "https://scsp-sharma-pg.netlify.app/sharma_pg": "Sharma PG",
+    "https://scsp-green-nest-pg.netlify.app/green_nest_pg": "Green Nest PG",
+    "https://scsp-annapurna-tiffin.netlify.app/annapurna_tiffin": "Annapurna Tiffin",
+    "https://scsp-zoom-scooters.netlify.app/zoom_scooters": "Zoom Scooters",
+    "https://scsp-sai-residency.netlify.app/sai_residency": "Sai Residency"
   },
   "commondefs": {
     "replacement_strings": {
@@ -54,11 +54,11 @@
         "website_get_profile",
         "website_get_directory",
         "website_total_cost",
-        "http://localhost:8081/sharma_pg",
-        "http://localhost:8082/green_nest_pg",
-        "http://localhost:8083/annapurna_tiffin",
-        "http://localhost:8084/zoom_scooters",
-        "http://localhost:8085/sai_residency"
+        "https://scsp-sharma-pg.netlify.app/sharma_pg",
+        "https://scsp-green-nest-pg.netlify.app/green_nest_pg",
+        "https://scsp-annapurna-tiffin.netlify.app/annapurna_tiffin",
+        "https://scsp-zoom-scooters.netlify.app/zoom_scooters",
+        "https://scsp-sai-residency.netlify.app/sai_residency"
       ]
     },
     {
