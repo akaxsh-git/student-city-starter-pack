@@ -15,6 +15,29 @@ Built for the Open Agentic Web Challenge (Cognizant) using the `agentify-website
 - `skills/agentify-website/` the skill and tools used to build the sites (Apache 2.0).
 - `docs/` the MVP spec.
 
+## Try it live
+
+- Hub: https://scsp-hub.netlify.app/
+- Providers: [Sharma PG](https://scsp-sharma-pg.netlify.app/), [Green Nest PG](https://scsp-green-nest-pg.netlify.app/), [Sai Residency](https://scsp-sai-residency.netlify.app/), [Annapurna Tiffin](https://scsp-annapurna-tiffin.netlify.app/), [Zoom Scooters](https://scsp-zoom-scooters.netlify.app/)
+
+## Which AI key to use
+
+Each visitor brings their own key; the site holds none, and the key stays in your browser. Any
+provider with an OpenAI-style `/chat/completions` API that allows browser calls works. These
+free-tier ones allowed browser calls when checked:
+
+| Provider | Router base URL | Get a key |
+|---|---|---|
+| Groq | `https://api.groq.com/openai/v1` | https://console.groq.com |
+| Google Gemini | `https://generativelanguage.googleapis.com/v1beta/openai` | https://aistudio.google.com |
+| OpenRouter | `https://openrouter.ai/api/v1` | https://openrouter.ai |
+| Cerebras | `https://api.cerebras.ai/v1` | https://cloud.cerebras.com |
+
+On the hub, open **AI model settings**, enter the router base URL, a model that supports tool
+calling (see the provider's model list) and your key, then save. Settings are stored per site
+address, so enter them once on each address you use. Free tiers have rate limits, and one
+hub question makes several model calls, so start with a short message such as "Show PGs in Pune".
+
 ## Run the whole demo locally
 
 Needs Node. From this folder:
